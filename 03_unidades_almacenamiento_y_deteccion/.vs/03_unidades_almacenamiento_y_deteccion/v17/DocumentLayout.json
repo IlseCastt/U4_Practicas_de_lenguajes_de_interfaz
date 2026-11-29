@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenguajesInterfaz\\practicasU4_github\\03_unidades_almacenamiento_y_deteccion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3056CAD-70E0-469F-9A6D-456053D9AC28}|03_unidades_almacenamiento_y_deteccion\\03_unidades_almacenamiento_y_deteccion.vcxproj|C:\\lenguajesInterfaz\\practicasU4_github\\03_unidades_almacenamiento_y_deteccion\\03_unidades_almacenamiento_y_deteccion\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C3056CAD-70E0-469F-9A6D-456053D9AC28}|03_unidades_almacenamiento_y_deteccion\\03_unidades_almacenamiento_y_deteccion.vcxproj|solutionrelative:03_unidades_almacenamiento_y_deteccion\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.asm",
+              "DocumentMoniker": "C:\\lenguajesInterfaz\\practicasU4_github\\03_unidades_almacenamiento_y_deteccion\\03_unidades_almacenamiento_y_deteccion\\main.asm",
+              "RelativeDocumentMoniker": "03_unidades_almacenamiento_y_deteccion\\main.asm",
+              "ToolTip": "C:\\lenguajesInterfaz\\practicasU4_github\\03_unidades_almacenamiento_y_deteccion\\03_unidades_almacenamiento_y_deteccion\\main.asm",
+              "RelativeToolTip": "03_unidades_almacenamiento_y_deteccion\\main.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-29T05:47:45.087Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

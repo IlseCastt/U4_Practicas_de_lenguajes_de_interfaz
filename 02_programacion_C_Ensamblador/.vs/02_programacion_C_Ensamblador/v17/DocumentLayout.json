@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41B580BE-11D0-4F62-883C-0ECFF4057398}|02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador.vcxproj|C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador\\sumar.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{41B580BE-11D0-4F62-883C-0ECFF4057398}|02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador.vcxproj|solutionrelative:02_programacion_C_Ensamblador\\sumar.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B580BE-11D0-4F62-883C-0ECFF4057398}|02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador.vcxproj|C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{41B580BE-11D0-4F62-883C-0ECFF4057398}|02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador.vcxproj|solutionrelative:02_programacion_C_Ensamblador\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador\\main.c",
+              "RelativeDocumentMoniker": "02_programacion_C_Ensamblador\\main.c",
+              "ToolTip": "C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador\\main.c",
+              "RelativeToolTip": "02_programacion_C_Ensamblador\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-29T05:45:13.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sumar.asm",
+              "DocumentMoniker": "C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador\\sumar.asm",
+              "RelativeDocumentMoniker": "02_programacion_C_Ensamblador\\sumar.asm",
+              "ToolTip": "C:\\lenguajesInterfaz\\practicasU4_github\\02_programacion_C_Ensamblador\\02_programacion_C_Ensamblador\\sumar.asm",
+              "RelativeToolTip": "02_programacion_C_Ensamblador\\sumar.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-29T05:41:14.026Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
