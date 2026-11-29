@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{3b4fef96-9567-4678-a2aa-eac760aeac6e}</ProjectGuid>
-    <RootNamespace>practica_01_posicionamiento_y_colores</RootNamespace>
+    <ProjectGuid>{f5a3fd5a-71a6-443c-9bcf-57e91caac03a}</ProjectGuid>
+    <RootNamespace>_01_posicionamiento_y_colores</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
