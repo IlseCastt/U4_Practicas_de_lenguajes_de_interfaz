@@ -11,5 +11,5 @@ Practicas de la unidad 4 de la materia de lenguajes de interfaz
 ## Índice
 1. [01 - Posicionamiento del cursor y cambio de colores en consola](./01_posicionamiento_y_colores/01_posicionamiento_y_colores/main.asm)
 2. [02 - Programación híbrida entre C y ensamblador](./02_programacion_C_Ensamblador/02_programacion_C_Ensamblador/sumar.asm)
-   - [- Main](./02_programacion_C_Ensamblador/02_programacion_C_Ensamblador/main.c)]
+   - [02 - Main](./02_programacion_C_Ensamblador/02_programacion_C_Ensamblador/main.c)]
 4. [03 - Consulta de unidades de almacenamiento y detección de una nueva unidad](./03_unidades_almacenamiento_y_deteccion/03_unidades_almacenamiento_y_deteccion/main.asm)
